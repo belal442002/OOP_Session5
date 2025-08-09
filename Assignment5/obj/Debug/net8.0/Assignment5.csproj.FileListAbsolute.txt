@@ -1,0 +1,14 @@
+E:\materials\Route\OOP\D05\OOP\Assignment5\bin\Debug\net8.0\Assignment5.exe
+E:\materials\Route\OOP\D05\OOP\Assignment5\bin\Debug\net8.0\Assignment5.deps.json
+E:\materials\Route\OOP\D05\OOP\Assignment5\bin\Debug\net8.0\Assignment5.runtimeconfig.json
+E:\materials\Route\OOP\D05\OOP\Assignment5\bin\Debug\net8.0\Assignment5.dll
+E:\materials\Route\OOP\D05\OOP\Assignment5\bin\Debug\net8.0\Assignment5.pdb
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.GeneratedMSBuildEditorConfig.editorconfig
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.AssemblyInfoInputs.cache
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.AssemblyInfo.cs
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.csproj.CoreCompileInputs.cache
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.dll
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\refint\Assignment5.dll
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.pdb
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\Assignment5.genruntimeconfig.cache
+E:\materials\Route\OOP\D05\OOP\Assignment5\obj\Debug\net8.0\ref\Assignment5.dll

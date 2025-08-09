@@ -1,0 +1,17 @@
+*Implicit Implementation of an Interface
+Each interface member is implemented as a public member in the class using the same signature.
+These members are accessible through both the interface reference and the class reference.
+It’s the most common approach because it’s straightforward and makes the members part of the class’s public API.
+Useful when you want the interface methods to be naturally available to anyone using the class, without needing to cast to the interface.
+
+*Explicit Implementation of an Interface
+The interface members are implemented in a way that they are only accessible through an interface reference, not directly from the class instance.
+The member name is prefixed with the interface name internally, which hides it from the class’s public API.
+Used when:
+Two interfaces have members with the same name and signature, but you need different implementations for each.
+You want to hide the interface members from the class’s direct usage, exposing them only when treating the object as that interface.
+You want to avoid polluting the class’s public API with methods or properties that are only relevant for certain interface contracts.
+
+Key Difference
+Implicit: Interface methods are part of the class’s public surface, can be accessed without casting.
+Explicit: Interface methods are not part of the class’s direct public surface; must cast to the interface to call them.

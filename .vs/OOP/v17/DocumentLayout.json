@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\materials\\Route\\OOP\\D05\\OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|e:\\materials\\route\\oop\\d05\\oop\\assignment5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|solutionrelative:assignment5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|e:\\materials\\route\\oop\\d05\\oop\\assignment5\\recipient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|solutionrelative:assignment5\\recipient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|e:\\materials\\route\\oop\\d05\\oop\\assignment5\\notificationdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|solutionrelative:assignment5\\notificationdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|e:\\materials\\route\\oop\\d05\\oop\\assignment5\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|solutionrelative:assignment5\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|e:\\materials\\route\\oop\\d05\\oop\\assignment5\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC228998-EEF4-440D-8206-249461095338}|Assignment5\\Assignment5.csproj|solutionrelative:assignment5\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5\\Program.cs",
+              "ToolTip": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Program.cs",
+              "RelativeToolTip": "Assignment5\\Program.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAC0AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:45:07.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationDisplay.cs",
+              "DocumentMoniker": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\NotificationDisplay.cs",
+              "RelativeDocumentMoniker": "Assignment5\\NotificationDisplay.cs",
+              "ToolTip": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\NotificationDisplay.cs",
+              "RelativeToolTip": "Assignment5\\NotificationDisplay.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:08:48.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Recipient.cs",
+              "DocumentMoniker": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Recipient.cs",
+              "RelativeDocumentMoniker": "Assignment5\\Recipient.cs",
+              "ToolTip": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Recipient.cs",
+              "RelativeToolTip": "Assignment5\\Recipient.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAgwC4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:00:28.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Notification.cs",
+              "RelativeDocumentMoniker": "Assignment5\\Notification.cs",
+              "ToolTip": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Notification.cs",
+              "RelativeToolTip": "Assignment5\\Notification.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T11:55:18.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Interfaces\\INotificationService.cs",
+              "RelativeDocumentMoniker": "Assignment5\\Interfaces\\INotificationService.cs",
+              "ToolTip": "E:\\materials\\Route\\OOP\\D05\\OOP\\Assignment5\\Interfaces\\INotificationService.cs",
+              "RelativeToolTip": "Assignment5\\Interfaces\\INotificationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T11:50:12.701Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
